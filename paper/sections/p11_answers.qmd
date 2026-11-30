@@ -1,0 +1,17 @@
+# Answers to the research questions {#sec-answers}
+
+**RQ1, size and trend.** The weighted children served rose from `r N$w15$text` in 2015 to `r N$w24$text` in 2024, after falling `r N$pand_drop$text` from 2019 to 2021. The 2024 count of weighted children served was `r N$ratio24_19$text` of the 2019 level.
+
+**RQ2, profile and geography.** Served children are younger than child members. Infants and children aged 1 to 4 make up `r N$u5_cohort$text` of the cohort versus `r N$u5_genpop$text` of members. Java accounts for `r N$java_share$text` of served children. The rate per 1,000 child members is `r N$ratio_best_papua$text` times higher in DKI Jakarta than in Papua.
+
+**RQ3, pathway.** Among children, `r N$entry_fktp$text` enter at primary care, while `r N$inf_entry_inp$text` of infants enter through an inpatient stay. In 2024, `r N$ref_op24$text` of outpatient hospital visits had a recorded referral. Of the referrals, `r N$refgeo_same$text` stay within the district, while `r N$out_mp$text` of hospital episodes for children in Maluku and Papua are served in another province.
+
+**RQ4, reasons for care.** Upper airway infections, fever, diarrhoea and dental disorders lead in primary care, while fever, diarrhoea and newborn conditions lead among admissions. Primary-care visits rose `r N$fktp_fold$text`-fold, and admissions rose `r N$inp_fold$text`-fold. Infants stay a mean of `r N$los_inf$text` days, compared with `r N$los_lo$text` to `r N$los_u5$text` days for older children.
+
+**RQ5, preventable care and deaths.** Ambulatory care sensitive conditions (ACSC) account for `r N$acsc_pct$text` of admissions, and vaccine-preventable diagnoses account for at least `r N$vpd_pct$text`. Over the ten years, infants account for `r N$deaths_inf$text` weighted hospital deaths. The claims give no mortality rate.
+
+**RQ6, layered burden.** Of the children, `r N$nc2plus$text` carry two or more monitored conditions. Children with two or more monitored conditions cost `r N$cost_ratio$text` times as much per child as children with none or one.
+
+**RQ7, spending.** Spending rose from IDR `r N$cost15$text` billion in 2015 to IDR `r N$cost24$text` billion in 2024. Admissions account for `r N$setting_inp24$text` of 2024 spending, and the costliest 10% of children absorb `r N$par10$text`.
+
+**RQ8, inequality.** The served rate of PPU is `r N$ppu_apbd_ratio$text` times the rate of PBI APBD, the concentration index of admissions is `r N$ci_inp$text`, and the representation index of Maluku and Papua is `r N$ri_mp$text`.

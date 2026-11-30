@@ -1,0 +1,25 @@
+# Conceptual framework and hypotheses {#sec-framework}
+
+## The pathway of a child in claims
+
+**Claims follow a child through five steps of care, and the framework states what each step should show.** An ill child first encounters the Jaminan Kesehatan Nasional (JKN) scheme at a Puskesmas or primary clinic (*fasilitas kesehatan tingkat pertama*, FKTP), or goes directly to hospital. FKTPs receive capitation payments and record some diagnoses. A referral sends the child to hospital or another referral facility (*fasilitas kesehatan rujukan tingkat lanjut*, FKRTL). The hospital records diagnoses, length of stay and the case-based tariff package of the Indonesian case-base groups (INA-CBG). Outcomes appear as length of stay, discharge status and the verified amount paid. @fig-framework links each step to the hypotheses in @tbl-hypotheses and shows the burden outside claims.
+
+```{r}
+#| label: fig-framework
+#| fig-cap: "**The pathway of care for a child in JKN: five steps are recorded in claims and the rest is not.** Conceptual diagram, not an estimated model. Upper row: the steps of the pathway with the hypotheses of @tbl-hypotheses that concern the step. Middle row: what the claims record at the step. Dashed box: what no claim records. Source: this study."
+#| fig-width: 8
+#| fig-height: 4.6
+f_framework()
+```
+
+## Hypotheses
+
+**Seven hypotheses set out what claims should show if children's care follows the pathway and the scheme reaches all children equally.** The hypotheses were written after earlier results from the same data had been seen and are tested by description only. The paper does not claim prior registration. The Discussion compares evidence with each hypothesis (@sec-discussion-hyp).
+
+```{r}
+#| label: tbl-hypotheses
+#| tbl-cap: "Hypotheses, the expectation in claims and the evidence the claims cannot supply"
+t_hypotheses()
+```
+
+*Note.* Hypotheses are discussed in @sec-discussion-hyp. *Source:* this study.

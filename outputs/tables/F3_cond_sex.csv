@@ -1,0 +1,17 @@
+"sex_lab","key","condition","n_pts","pct"
+"Laki-laki","ispa","ISPA",149640,53.26
+"Laki-laki","pneumonia","Pneumonia",12565,4.47
+"Laki-laki","diare","Diare/GE",49650,17.67
+"Laki-laki","dengue","Dengue",11314,4.03
+"Laki-laki","tifoid","Tifoid",19609,6.98
+"Laki-laki","neonatal_other","Kondisi neonatal",22417,7.98
+"Laki-laki","dermatitis","Dermatitis",28654,10.2
+"Laki-laki","karies","Karies/gigi",45536,16.21
+"Perempuan","ispa","ISPA",127532,51.79
+"Perempuan","pneumonia","Pneumonia",9460,3.84
+"Perempuan","diare","Diare/GE",38336,15.57
+"Perempuan","dengue","Dengue",9064,3.68
+"Perempuan","tifoid","Tifoid",15899,6.46
+"Perempuan","neonatal_other","Kondisi neonatal",18615,7.56
+"Perempuan","dermatitis","Dermatitis",24029,9.76
+"Perempuan","karies","Karies/gigi",44977,18.26

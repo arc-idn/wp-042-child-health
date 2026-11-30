@@ -1,0 +1,46 @@
+{
+"paper": 42,
+"figures": 54,
+"figure_edits": {
+"28": [
+[
+"ct x='123.32' y='228.21' width='34.00' height='13.72' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #8F3B17;' />\n",
+"<rect x='170.54' y='10.60' width='34.00' height='197.39' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #3D7F86;' ",
+"",
+512
+],
+[
+"ect x='287.02' y='276.22' width='21.49' height='8.65' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #8F3B17;' />\n",
+"<text x='160.25' y='284.49' style='font-size: 11.00px; font-family: \"Arial\";' textLength='29.34px' lengthAdjust='spacingAndGlyphs'>1 Mild</text>\n<text x='224.59",
+"",
+1024
+],
+[
+"lengthAdjust='spacingAndGlyphs'>3 Severe</text>\n",
+"</g>\n</g>\n</svg>\n",
+"",
+512
+]
+]
+},
+"text_edits": [
+[
+"=\"quarto-xref\">Section 3.3</a>). Cohort weights ",
+" so one sampled child in a thinly sampled stratu",
+"have a median of 34.1 and a long upper tail,",
+128
+],
+[
+"e (FKL23: 2 mild, 3 moderate, 4 severe), by year",
+". Companion: Table 34. Source: BPJS Kesehatan Sa",
+"; episodes of another or unknown level, fewer than 10, are not drawn",
+128
+],
+[
+"e (FKL23: 2 mild, 3 moderate, 4 severe), by year",
+". Companion: <a href=\"#tbl-e4-severity-year\" cla",
+"; episodes of another or unknown level, fewer than 10, are not drawn",
+128
+]
+]
+}

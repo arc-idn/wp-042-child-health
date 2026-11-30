@@ -1,0 +1,324 @@
+# Appendix {.unnumbered}
+
+## A.1 Companion tables {#sec-appendix-companions .unnumbered}
+
+Each table lists the values from a figure in the Results or Data section, so readers can look up the numbers directly.
+
+```{r}
+#| label: tbl-a5-stable-sub
+#| tbl-cap: "Companion of @fig-a5-stable-sub: all children and the stable subcohort, unit is weighted per cent of children"
+TBLS[["a5-stable-sub"]]
+```
+
+```{r}
+#| label: tbl-a1-prev-year
+#| tbl-cap: "Companion of @fig-a1-prev-year: children served by JKN each year, unit is unique children, weighted"
+TBLS[["a1-prev-year"]]
+```
+
+```{r}
+#| label: tbl-b0-visiting-year
+#| tbl-cap: "Companion of @fig-b0-visiting-year: children visiting each year, unit is unique children"
+TBLS[["b0-visiting-year"]]
+```
+
+```{r}
+#| label: tbl-a2-pyramid
+#| tbl-cap: "Companion of @fig-a2-pyramid: children served by age and sex, unit is unique children, weighted"
+TBLS[["a2-pyramid"]]
+```
+
+```{r}
+#| label: tbl-a3-geo-island
+#| tbl-cap: "Companion of @fig-a3-geo-island: the 15 provinces with the most served children, unit is unique children, weighted"
+TBLS[["a3-geo-island"]]
+```
+
+```{r}
+#| label: tbl-a4-prev-island-year
+#| tbl-cap: "Companion of @fig-a4-prev-island-year: children served each year by island, unit is unique children, weighted"
+TBLS[["a4-prev-island-year"]]
+```
+
+```{r}
+#| label: tbl-i1-served-rate
+#| tbl-cap: "Companion of @fig-i1-served-rate: served rate by province, unit is children served per 1,000 child members"
+TBLS[["i1-served-rate"]]
+```
+
+```{r}
+#| label: tbl-e3-deserts
+#| tbl-cap: "Companion of @fig-e3-deserts: the 12 provinces with the lowest served rate, unit is children served per 1,000 child JKN members"
+TBLS[["e3-deserts"]]
+```
+
+```{r}
+#| label: tbl-b1-entry
+#| tbl-cap: "Companion of @fig-b1-entry: level of care at the first observed contact, unit is unique children, sample and weighted"
+TBLS[["b1-entry"]]
+```
+
+```{r}
+#| label: tbl-b2-entry-band
+#| tbl-cap: "Companion of @fig-b2-entry-band: level of care at the first observed contact, by age group, unit is unique children, sample and weighted"
+TBLS[["b2-entry-band"]]
+```
+
+```{r}
+#| label: tbl-b3-entry-seg
+#| tbl-cap: "Companion of @fig-b3-entry-seg: level of care at the first observed contact, by membership segment, unit is unique children, sample and weighted"
+TBLS[["b3-entry-seg"]]
+```
+
+```{r}
+#| label: tbl-c3-coverage
+#| tbl-cap: "Companion of @fig-c3-coverage: levels of care reached by children, unit is unique children, sample and weighted"
+TBLS[["c3-coverage"]]
+```
+
+```{r}
+#| label: tbl-d1-referral
+#| tbl-cap: "Companion of @fig-d1-referral: share of hospital visits with a recorded primary-care referral, by year and setting, unit is hospital visits (sample)"
+TBLS[["d1-referral"]]
+```
+
+```{r}
+#| label: tbl-d2-ref-type
+#| tbl-cap: "Companion of @fig-d2-ref-type: type of the referring facility, unit is hospital claim rows, sample and weighted"
+TBLS[["d2-ref-type"]]
+```
+
+```{r}
+#| label: tbl-d3-ref-geo
+#| tbl-cap: "Companion of @fig-d3-ref-geo: geography of referral, unit is hospital episodes with a recorded referring facility"
+TBLS[["d3-ref-geo"]]
+```
+
+```{r}
+#| label: tbl-e1-geo-resfac
+#| tbl-cap: "Companion of @fig-e1-geo-resfac: district of residence against district of the hospital, unit is hospital episodes"
+TBLS[["e1-geo-resfac"]]
+```
+
+```{r}
+#| label: tbl-e2-geo-outdist
+#| tbl-cap: "Companion of @fig-e2-geo-outdist: hospital care in another province, by island of residence, unit is hospital episodes"
+TBLS[["e2-geo-outdist"]]
+```
+
+```{r}
+#| label: tbl-c1-fktp-dx
+#| tbl-cap: "Companion of @fig-c1-fktp-dx: the 15 most frequent diagnoses at primary care, unit is visits, sample and weighted"
+TBLS[["c1-fktp-dx"]]
+```
+
+```{r}
+#| label: tbl-c2-fktp-year
+#| tbl-cap: "Companion of @fig-c2-fktp-year: primary-care visits each year, unit is visits, sample and weighted"
+TBLS[["c2-fktp-year"]]
+```
+
+```{r}
+#| label: tbl-e1-util-year
+#| tbl-cap: "Companion of @fig-e1-util-year: visits by level of care and year, unit is visits, weighted"
+TBLS[["e1-util-year"]]
+```
+
+```{r}
+#| label: tbl-i4-visits-per-child
+#| tbl-cap: "Companion of @fig-i4-visits-per-child: claims per child by year, unit is claims and unique children"
+TBLS[["i4-visits-per-child"]]
+```
+
+```{r}
+#| label: tbl-e5-inp-dx
+#| tbl-cap: "Companion of @fig-e5-inp-dx: the 15 most frequent diagnoses of admissions, unit is inpatient episodes, sample and weighted"
+TBLS[["e5-inp-dx"]]
+```
+
+```{r}
+#| label: tbl-e6-out-dx
+#| tbl-cap: "Companion of @fig-e6-out-dx: the 15 most frequent diagnoses of hospital outpatient visits, unit is visits, sample and weighted"
+TBLS[["e6-out-dx"]]
+```
+
+```{r}
+#| label: tbl-e2-los-band
+#| tbl-cap: "Companion of @fig-e2-los-band: length of stay by age group, unit is inpatient episodes"
+TBLS[["e2-los-band"]]
+```
+
+```{r}
+#| label: tbl-e3-los-year
+#| tbl-cap: "Companion of @fig-e3-los-year: length of stay by year, unit is inpatient episodes"
+TBLS[["e3-los-year"]]
+```
+
+```{r}
+#| label: tbl-e4-severity-year
+#| tbl-cap: "Companion of @fig-e4-severity-year: severity of inpatient episodes, unit is episodes, sample and weighted"
+TBLS[["e4-severity-year"]]
+```
+
+```{r}
+#| label: tbl-f1-cond-prev
+#| tbl-cap: "Companion of @fig-f1-cond-prev: prevalence of child conditions among served children, unit is unique children"
+TBLS[["f1-cond-prev"]]
+```
+
+```{r}
+#| label: tbl-f2-cond-band
+#| tbl-cap: "Companion of @fig-f2-cond-band: prevalence of child conditions by age group, unit is per cent of sampled children"
+TBLS[["f2-cond-band"]]
+```
+
+```{r}
+#| label: tbl-f3-cond-sex
+#| tbl-cap: "Companion of @fig-f3-cond-sex: prevalence of child conditions by sex, unit is per cent of sampled children"
+TBLS[["f3-cond-sex"]]
+```
+
+```{r}
+#| label: tbl-f4-neonatal-year
+#| tbl-cap: "Companion of @fig-f4-neonatal-year: children with conditions of the newborn over the ten years, unit is unique children (sample)"
+TBLS[["f4-neonatal-year"]]
+```
+
+```{r}
+#| label: tbl-f5-infect-year
+#| tbl-cap: "Companion of @fig-f5-infect-year: children served for infections and immunisation each year, unit is unique children, weighted"
+TBLS[["f5-infect-year"]]
+```
+
+```{r}
+#| label: tbl-f6-acsc
+#| tbl-cap: "Companion of @fig-f6-acsc: admissions for ambulatory care sensitive conditions by year, unit is inpatient episodes"
+TBLS[["f6-acsc"]]
+```
+
+```{r}
+#| label: tbl-f8-vpd-fraction
+#| tbl-cap: "Companion of @fig-f8-vpd-fraction: vaccine-preventable admissions among all admissions, unit is inpatient episodes"
+TBLS[["f8-vpd-fraction"]]
+```
+
+```{r}
+#| label: tbl-f8-vpd-year
+#| tbl-cap: "Companion of @fig-f8-vpd-year: immunisation visits and vaccine-preventable admissions by year, unit is weighted children and episodes"
+TBLS[["f8-vpd-year"]]
+```
+
+```{r}
+#| label: tbl-f7-mort-year
+#| tbl-cap: "Companion of @fig-f7-mort-year: deaths recorded in hospital by age group, unit is death episodes"
+TBLS[["f7-mort-year"]]
+```
+
+```{r}
+#| label: tbl-g1-ncond-dist
+#| tbl-cap: "Companion of @fig-g1-ncond-dist: number of monitored conditions per child, unit is unique children, sample and weighted"
+TBLS[["g1-ncond-dist"]]
+```
+
+```{r}
+#| label: tbl-g2-ncond-band
+#| tbl-cap: "Companion of @fig-g2-ncond-band: layered burden by age group, unit is unique children"
+TBLS[["g2-ncond-band"]]
+```
+
+```{r}
+#| label: tbl-g4-cooccur
+#| tbl-cap: "Companion of @fig-g4-cooccur: co-occurring condition pairs, unit is unique children, weighted"
+TBLS[["g4-cooccur"]]
+```
+
+```{r}
+#| label: tbl-g3-cost-split
+#| tbl-cap: "Companion of @fig-g3-cost-split: cost of children with none or one condition and with two or more, unit is unique children"
+TBLS[["g3-cost-split"]]
+```
+
+```{r}
+#| label: tbl-h1-cost-year
+#| tbl-cap: "Companion of @fig-h1-cost-year: hospital spending on children by year, unit is rupiah, verified amount (FKL48)"
+TBLS[["h1-cost-year"]]
+```
+
+```{r}
+#| label: tbl-h2-cost-setting-year
+#| tbl-cap: "Companion of @fig-h2-cost-setting-year: spending by setting and year, unit is rupiah billion"
+TBLS[["h2-cost-setting-year"]]
+```
+
+```{r}
+#| label: tbl-h3-cost-band
+#| tbl-cap: "Companion of @fig-h3-cost-band: hospital spending per child by age group, unit is rupiah, verified amount (FKL48)"
+TBLS[["h3-cost-band"]]
+```
+
+```{r}
+#| label: tbl-h4-cost-island
+#| tbl-cap: "Companion of @fig-h4-cost-island: hospital spending by island, unit is rupiah, verified amount (FKL48)"
+TBLS[["h4-cost-island"]]
+```
+
+```{r}
+#| label: tbl-h5-cbg-top
+#| tbl-cap: "Companion of @fig-h5-cbg-top: concentration of spending among the costliest children, unit is per cent of spending"
+TBLS[["h5-cbg-top"]]
+```
+
+```{r}
+#| label: tbl-i5-served-rate-seg
+#| tbl-cap: "Companion of @fig-i5-served-rate-seg: served rate by membership segment, unit is children served per 1,000 child members"
+TBLS[["i5-served-rate-seg"]]
+```
+
+```{r}
+#| label: tbl-i2-equity-segment
+#| tbl-cap: "Companion of @fig-i2-equity-segment: use of care and served rate by membership segment, unit is unique children"
+TBLS[["i2-equity-segment"]]
+```
+
+```{r}
+#| label: tbl-i6-ses-gradient
+#| tbl-cap: "Companion of @fig-i6-ses-gradient: children ever admitted by membership segment, unit is unique children"
+TBLS[["i6-ses-gradient"]]
+```
+
+```{r}
+#| label: tbl-i6-conc-index
+#| tbl-cap: "Companion of @fig-i6-conc-index: concentration indices, unit is index"
+TBLS[["i6-conc-index"]]
+```
+
+```{r}
+#| label: tbl-i7-age-std-seg
+#| tbl-cap: "Companion of @fig-i7-age-std-seg: age-standardised ratio by membership segment, unit is patients and ratio"
+TBLS[["i7-age-std-seg"]]
+```
+
+```{r}
+#| label: tbl-i1b-repr-index
+#| tbl-cap: "Companion of @fig-i1b-repr-index: representation index, unit is per cent of children"
+TBLS[["i1b-repr-index"]]
+```
+
+```{r}
+#| label: tbl-i3-equity-island
+#| tbl-cap: "Companion of @fig-i3-equity-island: use of care by island, unit is unique children"
+TBLS[["i3-equity-island"]]
+```
+
+## A.2 Where the exhibits of the earlier edition went {#sec-appendix-exhibits .unnumbered}
+
+**Every exhibit of edition 3 is kept.** The figures moved into the Results and the Data section, and the companion tables moved into Appendix A.1. @tbl-exhibit-map gives the old number of each exhibit and the new numbers.
+
+```{r}
+#| label: tbl-exhibit-map
+#| tbl-cap: "Map of the exhibits of edition 3 to the exhibits of this paper"
+t_exhibit_map()
+```
+
+*Note.* The numbers behind every exhibit are unchanged: the companion tables written by this render are identical to the companion tables of edition 3. *Source:* this study.
+

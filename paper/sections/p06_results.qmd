@@ -1,0 +1,581 @@
+# Results {#sec-results}
+
+**The results answer the eight research questions in order.** @tbl-headline lists eight figures with the main findings. The last column points to the section explaining each finding. Figure captions identify each share as calculated from sampled children or claims (sample) or as weighted. The exhibits use both measures, and the companion tables in Appendix A.1 give the numbers behind every chart.
+
+```{r}
+#| label: tbl-headline
+#| tbl-cap: "Eight findings of the paper"
+t_headline()
+```
+
+*Note.* Spending is the verified amount (FKL48). *Source:* BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15.
+
+## RQ1: How many children does JKN serve, and how has the number changed? {#sec-results-rq1}
+
+### Children served each year {#sec-rq1-trend}
+
+**The weighted number of children served rose from `r N$w15$text` in 2015 to `r N$w24$text` in 2024, with a fall in 2020 and 2021 and a return to the level of 2019 by 2024.** The sample grew from `r N$raw15$text` children in 2015 to `r N$raw24$text` children in 2024 (@fig-a1-prev-year, @tbl-a1-prev-year). The weighted number rose fastest from 2015 to 2017. The claims cannot separate membership growth from a rise in the share of children who use care because annual membership has no verified source (@sec-data-checks).
+
+```{r}
+#| label: fig-a1-prev-year
+#| fig-cap: "**The weighted number of children served fell in 2020 and 2021 and returned to the level of 2019 by 2024.** Weighted unique children with at least one claim in the year, by age group. The shaded band marks the pandemic years 2020 and 2021. Companion: @tbl-a1-prev-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.9
+ex_a1_prev_year()
+```
+
+**The pandemic years lowered the number of children served by `r N$pand_drop$text` from 2019 to 2021.** The weighted number fell from `r N$w19$text` in 2019 to `r N$w21$text` in 2021. By 2024, the weighted number had reached `r N$w24$text`, `r N$ratio24_19$text` of the 2019 level. A systematic review found a median reduction of `r N$moy_all$text` in health services during the pandemic. The median reduction was larger in visits (`r N$moy_visits$text`) than in admissions (`r N$moy_adm$text`) [@moynihan2021]. The fall in children served agrees with the review. The claims cannot show whether children who did not appear in 2020 and 2021 had less illness or deferred care.
+
+**The share of children younger than five years among the weighted children served fell from `r N$u5_15$text` in 2015 to `r N$u5_24$text` in 2024.** The number of children aged five years and older grew faster. The claims cannot separate a change in the age distribution of members from the under-capture of infants born after the snapshot (@sec-data-cohort).
+
+### Children visiting each year {#sec-rq1-visiting}
+
+**The children who visited a service in a year are the same children as the total across age groups, and each child counts once in the year.** @fig-b0-visiting-year shows the @fig-a1-prev-year series without the age split. The weighted number of children visiting rose `r N$vis_fold$text`-fold from 2015 to 2024.
+
+```{r}
+#| label: fig-b0-visiting-year
+#| fig-cap: "**Children visiting a service each year follow the same course as the children served.** Weighted unique children with at least one primary-care or hospital claim in the year. Companion: @tbl-b0-visiting-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_b0_visiting_year()
+```
+
+## RQ2: Who are the children, and where do the children live? {#sec-results-rq2}
+
+### Who the children are {#sec-rq2-profile}
+
+**Served children are younger than the child members of the scheme.** Infants and children aged 1 to 4 years are `r N$u5_cohort$text` of the cohort and `r N$u5_genpop$text` of the child members. Children aged 10 to 14 years and adolescents are `r N$old_cohort$text` of the cohort and `r N$old_genpop$text` of the child members (@tbl-table1). The cohort is nearly balanced by sex. Boys make up `r N$male_cohort$text` of the cohort and `r N$male_genpop$text` of the child members. The wage-earner segment (PPU) makes up `r N$ppu_cohort$text` of the cohort and `r N$ppu_genpop$text` of the child members. The regionally subsidised segment (PBI APBD) makes up `r N$apbd_cohort$text` of the cohort and `r N$apbd_genpop$text` of the child members. Ward class III includes `r N$c3_cohort$text` of the cohort and `r N$c3_genpop$text` of the child members.
+
+```{r}
+#| label: tbl-table1
+#| tbl-cap: "Characteristics of served children against the child members of JKN, weighted column percentages"
+tb_table1()
+```
+
+*Note.* FKTP denotes primary care and FKRTL the hospital. The FKTP and FKRTL columns overlap. *Source:* BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15.
+
+**Hospital contacts concentrate in the youngest children and in the segments with higher ward classes.** Infants make up `r N$inf_fktp$text` of the children recorded in primary care and `r N$inf_fkrtl$text` of the children recorded in hospital. Ward class I accounts for `r N$c1_fktp$text` of the children in primary care and `r N$c1_fkrtl$text` of the children in hospital (@tbl-table1). The wage-earner segment accounts for `r N$ppu_fktp$text` of the children in primary care and `r N$ppu_fkrtl$text` of the children in hospital.
+
+**Children of 5 to 9 years are the largest age group of the cohort.** Of the weighted cohort, `r N$s_5_9$text` are aged 5 to 9 years, `r N$s_10_14$text` aged 10 to 14 years and `r N$s_inf$text` are infants (@fig-l0-strata).
+
+```{r}
+#| label: fig-l0-strata
+#| fig-cap: "**Children aged 5 to 9 years are the largest age group of the cohort.** Weighted unique children by age group at the earliest claim, with the weighted share of the cohort. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.2
+ex_l0_strata()
+```
+
+**Boys outnumber girls at every age from 0 to 14 years, and girls outnumber boys from 15 years.** Boys make up `r N$male_inf$text` of infants. At age 17, the weighted cohort includes `r N$f17$text` girls against `r N$m17$text` boys (@fig-a2-pyramid). The figure counts children, not visits, so the pattern describes the served cohort's sex composition.
+
+```{r}
+#| label: fig-a2-pyramid
+#| fig-cap: "**Boys outnumber girls up to the age of 14 years.** Weighted unique children by single year of age and sex, boys to the left and girls to the right. Companion: @tbl-a2-pyramid. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11
+#| fig-height: 8
+ex_a2_pyramid()
+```
+
+### Where the children live {#sec-rq2-geo}
+
+**Java holds `r N$java_share$text` of the served children and Maluku and Papua hold `r N$mp_share$text`.** Sumatra accounts for `r N$sum_share$text`, Sulawesi `r N$sul_share$text`, Kalimantan `r N$kal_share$text` and Bali and Nusa Tenggara `r N$bnt_share$text` (@fig-a3-geo-island). Jawa Barat, Jawa Tengah and Jawa Timur together account for `r N$java3_share$text` of the served children. @tbl-a3-geo-island lists the 15 largest provinces.
+
+```{r}
+#| label: fig-a3-geo-island
+#| fig-cap: "**Java holds more than half of the served children.** Weighted unique children over 2015 to 2024 by island of residence, with the weighted share of the cohort. Companion: @tbl-a3-geo-island. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.8
+ex_a3_geo_island()
+```
+
+**The number of served children grew in every island group after 2021, and the growth was slowest in Maluku and Papua.** Between 2015 and 2024, the weighted number of children in Maluku and Papua rose `r N$fold_mp$text`-fold, against `r N$fold_java$text`-fold in Java and `r N$fold_kal$text`-fold in Kalimantan (@fig-a4-prev-island-year). Differences in the pace of growth reflect both membership growth and growth in recorded service. The claims cannot separate membership growth from growth in recorded service.
+
+```{r}
+#| label: fig-a4-prev-island-year
+#| fig-cap: "**The number of served children rose in every island group, and the rise was smallest in Maluku and Papua.** Weighted unique children with at least one claim in the year, by island of residence; children of unknown residence are not drawn. Companion: @tbl-a4-prev-island-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.9
+ex_a4_prev_island_year()
+```
+
+**The served rate per 1,000 child members is highest in the capital region and lowest in Maluku and Papua.** DKI Jakarta serves `r N$rate_dki$text` children per 1,000 child members over the decade, and DI Yogyakarta serves `r N$rate_diy$text` (@fig-i1-served-rate). The four lowest-rate provinces are in Maluku and Papua. Rates range from `r N$rate_papua$text` per 1,000 in Papua to `r N$rate_malut$text` in Maluku Utara. DKI Jakarta's rate is `r N$ratio_best_papua$text` times Papua's rate (@fig-e3-deserts).
+
+```{r}
+#| label: fig-i1-served-rate
+#| fig-cap: "**Served rates are highest in the capital region.** Children served per 1,000 child JKN members of the province over 2015 to 2024, for the 18 provinces with the highest rates; the rate is capped at 1,000. Companion: @tbl-i1-served-rate. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 7.5
+ex_i1_served_rate()
+```
+
+```{r}
+#| label: fig-e3-deserts
+#| fig-cap: "**The four provinces of Maluku and Papua have the lowest served rates.** Children served per 1,000 child JKN members of the province over 2015 to 2024 for the 12 provinces with the lowest rates; the bracket gives the ratio of the best rate (DKI Jakarta) to the rate of the province. Companion: @tbl-e3-deserts. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 7
+ex_e3_deserts()
+```
+
+**The provinces with the lowest rates also include large provinces outside the east, and the rates are cumulative.** Nusa Tenggara Timur (`r N$rate_ntt$text` per 1,000), Kalimantan Tengah (`r N$rate_kalteng$text`) and Kalimantan Barat (`r N$rate_kalbar$text`) are among the 12 provinces with the lowest rates, alongside Sumatera Utara (`r N$rate_sumut$text`) and Riau (`r N$rate_riau$text`). The rate divides children served over ten years by the province's child members. The rate is cumulative, not a prevalence, and the largest provinces' denominator includes children who left the scheme.
+
+## RQ3: How do children reach care? {#sec-results-rq3}
+
+### The first contact {#sec-rq3-entry}
+
+**Four in five children enter JKN at primary care, and infants are the exception.** Of the `r N$n_cohort$text` children, `r N$entry_fktp$text` had a primary-care claim first, `r N$entry_out$text` entered through a hospital outpatient visit and `r N$entry_inp$text` through an inpatient stay (@fig-b1-entry; shares of the sampled children). Two in three infants (`r N$inf_entry_inp$text`) enter through an inpatient stay, against `r N$u5_entry_inp$text` of children aged 1 to 4 years and `r N$c59_entry_inp$text` of children aged 5 to 9 years (@fig-b2-entry-band). An infant's first observed claim is often an admission in the first days of life. Neonatal conditions are recorded for `r N$neo_inf$text` of infants (@sec-rq4-conditions).
+
+```{r}
+#| label: fig-b1-entry
+#| fig-cap: "**Four in five children enter at primary care.** Level of care of the earliest claim of each child in 2015 to 2024; a primary-care claim counts first when two levels share a date. Share of sampled children. Companion: @tbl-b1-entry. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.0
+ex_b1_entry()
+```
+
+```{r}
+#| label: fig-b2-entry-band
+#| fig-cap: "**Infants enter mainly through an inpatient stay.** Level of care of the earliest claim, by age group at the claim. Share of sampled children. Companion: @tbl-b2-entry-band. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_b2_entry_band()
+```
+
+**The share of children who enter at primary care differs between membership segments.** The share is `r N$seg_fktp_apbn$text` in the nationally subsidised segment (PBI APBN) and `r N$seg_fktp_pbpu$text` in the self-paying segment (PBPU). Entry through an inpatient stay is `r N$seg_inp_pbpu$text` in the self-paying segment, against `r N$seg_inp_apbn$text` in PBI APBN, a ratio of `r N$seg_inp_ratio$text` (@fig-b3-entry-seg). The differences describe the setting of the first recorded claim. The claims cannot separate need from access.
+
+```{r}
+#| label: fig-b3-entry-seg
+#| fig-cap: "**The share of children entering at primary care differs between membership segments.** Level of care of the earliest claim, by membership segment; PBI is the segment subsidised by government. Share of sampled children. Companion: @tbl-b3-entry-seg. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_b3_entry_seg()
+```
+
+### Levels of care reached {#sec-rq3-levels}
+
+**Two in three children are recorded only in primary care, and one in fourteen is recorded only in hospital.** Of the weighted children, `r N$cov_fktp$text` were recorded in primary care only, `r N$cov_both$text` at both levels and `r N$cov_fkrtl$text` in hospital only (@fig-c3-coverage). Children recorded only in hospital have no primary-care claim in the sample. The claims cannot show whether primary care was used but not recorded.
+
+```{r}
+#| label: fig-c3-coverage
+#| fig-cap: "**Two in three children are recorded only in primary care.** Weighted unique children by the combination of primary care (FKTP) and hospital care (FKRTL) recorded over the ten years. Companion: @tbl-c3-coverage. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.0
+ex_c3_coverage()
+```
+
+### Referral {#sec-rq3-referral}
+
+**The recorded primary-care referral rose from none in 2015 to `r N$ref_op24$text` of outpatient hospital visits in 2024, and the field is almost never filled for admissions.** The share of outpatient hospital visits with a referral was `r N$ref_op17$text` in 2017, `r N$ref_op18$text` in 2018 and `r N$ref_op19$text` in 2019. From 2019, the share stayed between `r N$ref_lo$text` and `r N$ref_hi$text` (@fig-d1-referral). The referral field was consistently filled only from about 2018. Shares before 2018 are lower bounds and do not show a decline in gatekeeping. For admissions, the recorded share was `r N$ref_inp24$text` in 2024. About `r N$ref_none$text` of children's outpatient hospital visits from 2019 onward have no recorded referral. The claims cannot separate a follow-up visit, a visit without referral and a missing record.
+
+```{r}
+#| label: fig-d1-referral
+#| fig-cap: "**The recorded primary-care referral of outpatient hospital visits rose from none to about half of the visits.** Share of hospital visits with a recorded primary-care referral (field FKP02), by year and setting. The field fills consistently only from about 2018, so earlier shares are lower bounds, and the field is almost never filled for admissions. Share of sampled claims. Companion: @tbl-d1-referral. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_d1_referral()
+```
+
+**Hospitals refer more children to hospital care than Puskesmas do.** Hospitals account for `r N$ref_hosp$text` of hospital claim rows, primary clinics for `r N$ref_clinic$text`, Puskesmas for `r N$ref_pusk$text`, general practitioners and private practices for `r N$ref_gp$text`, and unrecorded referrers for `r N$ref_unrec$text` (@fig-d2-ref-type; shares of sampled claim rows). The primary-care gatekeeper therefore covers only part of the referral flow.
+
+```{r}
+#| label: fig-d2-ref-type
+#| fig-cap: "**Hospitals refer more children to hospital care than Puskesmas do.** Hospital claim rows (sample) by the type of the referring facility (FKL28); types under 0.2 per cent are not drawn. Companion: @tbl-d2-ref-type. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 6
+ex_d2_ref_type()
+```
+
+**Referrals stay local.** Of the hospital episodes with a recorded referring facility, `r N$refgeo_same$text` are served in the referring facility's district, `r N$refgeo_cross$text` in another district of the same province and `r N$refgeo_prov$text` in another province (@fig-d3-ref-geo).
+
+```{r}
+#| label: fig-d3-ref-geo
+#| fig-cap: "**Referrals stay local.** Share of hospital episodes with a recorded referring facility, by whether the referring district (FKL25, FKL26) equals the serving district (FKL05, FKL06), lies in the same province or lies in another province. Companion: @tbl-d3-ref-geo. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 4.5
+ex_d3_ref_geo()
+```
+
+### Travel to hospital {#sec-rq3-travel}
+
+**Seven in ten hospital episodes are served in the district where the child lives, and one in fourteen crosses a provincial border.** The episode shares are `r N$res_same$text` in the district of residence, `r N$res_cross$text` in another district of the same province and `r N$res_prov$text` in another province (@fig-e1-geo-resfac).
+
+```{r}
+#| label: fig-e1-geo-resfac
+#| fig-cap: "**Seven in ten hospital episodes are served in the district of residence.** Share of hospital episodes by whether the serving facility lies in the district of residence (PSTV09, PSTV10), in another district of the same province or in another province. Companion: @tbl-e1-geo-resfac. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 4.5
+ex_e1_geo_resfac()
+```
+
+**Children of Maluku and Papua cross a provincial border for hospital care more often than children of any other island group.** The share of hospital episodes served in another province is `r N$out_mp$text` in Maluku and Papua, against `r N$out_java$text` in Java, `r N$out_sul$text` in Sulawesi, `r N$out_sum$text` in Sumatra, `r N$out_kal$text` in Kalimantan and `r N$out_bnt$text` in Bali and Nusa Tenggara (@fig-e2-geo-outdist). The Maluku and Papua share is `r N$out_ratio$text` times Java's share. The claims do not show whether travel reflects choice or a lack of a hospital in the province.
+
+```{r}
+#| label: fig-e2-geo-outdist
+#| fig-cap: "**Children of Maluku and Papua cross a provincial border for hospital care most often.** Share of hospital episodes served in a province different from the province of residence, by island of residence. Companion: @tbl-e2-geo-outdist. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 5.5
+ex_e2_geo_outdist()
+```
+
+## RQ4: Which conditions bring children to care? {#sec-results-rq4}
+
+### Primary care {#sec-rq4-primary}
+
+**Infections of the upper airway, fever, diarrhoea and dental disorders dominate the diagnoses of children at primary care.** Acute upper respiratory infections of multiple and unspecified sites (J06) are the most frequent diagnosis, with `r N$fktp_j06$text` weighted visits, followed by the common cold (J00) with `r N$fktp_j00$text` and fever of other and unknown origin (R50) with `r N$fktp_r50$text` (@fig-c1-fktp-dx). Other gastroenteritis and colitis of infectious and unspecified origin (A09), diseases of pulp and periapical tissues (K04) and disorders of tooth development and eruption (K00) follow, and the 15 most frequent diagnoses also include acute pharyngitis, influenza with the virus not identified, cough, functional dyspepsia, other dermatitis, gastritis and duodenitis, dental caries and acute tonsillitis. These are the conditions that the Integrated Management of Childhood Illness strategy targets, and the evidence of the strategy on child mortality is of low certainty [@gera2016].
+
+```{r}
+#| label: fig-c1-fktp-dx
+#| fig-cap: "**Infections of the upper airway, fever and diarrhoea lead the diagnoses of children at primary care.** The 15 most frequent diagnoses by weighted primary-care visits; Z codes are excluded. Companion: @tbl-c1-fktp-dx. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 8
+ex_c1_fktp_dx()
+```
+
+**Primary-care visits of children rose `r N$fktp_fold$text`-fold from 2015 to 2024, with a fall of `r N$fktp_pand$text` in 2020.** Weighted visits grew from `r N$fktp15$text` in 2015 to `r N$fktp24$text` in 2024 (@fig-c2-fktp-year). The rise was steeper from 2015 to 2017 than after 2017, and the claims cannot separate membership growth from growth in recording.
+
+```{r}
+#| label: fig-c2-fktp-year
+#| fig-cap: "**Primary-care visits of children rose five-fold between 2015 and 2024.** Weighted primary-care visits per year. Companion: @tbl-c2-fktp-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_c2_fktp_year()
+```
+
+### Hospital care {#sec-rq4-hospital}
+
+**Hospital outpatient visits of children grew `r N$out_fold$text`-fold and admissions grew `r N$inp_fold$text`-fold between 2015 and 2024, and admissions fell by `r N$inp_pand$text` between 2019 and 2021.** Weighted hospital outpatient visits rose from `r N$out15$text` to `r N$out24$text`, and the weighted admissions rose from `r N$inp15$text` to `r N$inp24$text`, after a low of `r N$inp21$text` in 2021 (@fig-e1-util-year). Admissions in 2024 were `r N$inp24_21$text` times the admissions in 2021.
+
+```{r}
+#| label: fig-e1-util-year
+#| fig-cap: "**Hospital visits of children rose after the pandemic years.** Weighted visits by level of care and year. Companion: @tbl-e1-util-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.9
+ex_e1_util_year()
+```
+
+**The number of claims per visiting child rose `r N$cpc_fold$text`-fold, from `r N$cpc15$text` in 2015 to `r N$cpc24$text` in 2024.** The mean fell to `r N$cpc20$text` in 2020 and recovered to `r N$cpc23$text` in 2023 (@fig-i4-visits-per-child). Visiting children therefore had more claims on average in 2024 than in 2015, but the claims cannot separate more illness from more recording.
+
+```{r}
+#| label: fig-i4-visits-per-child
+#| fig-cap: "**The number of claims per visiting child rose over the decade.** Mean claims per child visiting a service, by year. Companion: @tbl-i4-visits-per-child. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_i4_visits_per_child()
+```
+
+**Fever, diarrhoea and conditions of the newborn lead the diagnoses of admissions, and chronic and developmental conditions lead the diagnoses of hospital outpatient visits.** Fever of other and unknown origin (R50) is the most frequent admission diagnosis with `r N$inp_r50$text` sampled episodes, followed by other gastroenteritis and colitis of infectious and unspecified origin (A09) with `r N$inp_a09$text` and the fetus and newborn affected by other complications of labour and delivery (P03) with `r N$inp_p03$text` (@fig-e5-inp-dx). Pneumonia with the organism unspecified, typhoid and paratyphoid fevers, dengue haemorrhagic fever, convulsions not elsewhere classified, birth asphyxia and neonatal jaundice from other and unspecified causes are also among the 15 most frequent admission diagnoses. Fever of other and unknown origin (R50) also ranks first for hospital outpatient visits, with `r N$out_r50$text` sampled visits, followed by the specific developmental disorders of speech and language (F80) with `r N$out_f80$text` and epilepsy (G40) with `r N$out_g40$text` (@fig-e6-out-dx). Thalassaemia, disorders of refraction and accommodation, lack of expected normal physiological development and cerebral palsy are among the other chronic and developmental conditions in the 15 most frequent outpatient diagnoses.
+
+```{r}
+#| label: fig-e5-inp-dx
+#| fig-cap: "**Fever, diarrhoea and conditions of the newborn lead the diagnoses of admissions.** The 15 most frequent diagnoses by weighted inpatient episodes; Z codes are excluded. Companion: @tbl-e5-inp-dx. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 8
+ex_e5_inp_dx()
+```
+
+```{r}
+#| label: fig-e6-out-dx
+#| fig-cap: "**Chronic and developmental conditions lead the diagnoses of hospital outpatient visits besides fever.** The 15 most frequent diagnoses by weighted hospital outpatient visits; Z codes are excluded. Companion: @tbl-e6-out-dx. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 8
+ex_e6_out_dx()
+```
+
+**Infants stay longest, and the mean stay has hardly changed over the decade.** Mean stays are `r N$los_inf$text` days for infants, `r N$los_u5$text` days for children aged 1 to 4 years and `r N$los_lo$text` to `r N$los_hi$text` days for older children (@fig-e2-los-band). The median is `r N$los_med$text` days in every age group. The mean stay varies between `r N$losy_lo$text` and `r N$losy_hi$text` days across years (@fig-e3-los-year).
+
+```{r}
+#| label: fig-e2-los-band
+#| fig-cap: "**Infants stay longest in hospital.** Mean length of stay in days per inpatient episode, by age group. Companion: @tbl-e2-los-band. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 6.2
+ex_e2_los_band()
+```
+
+```{r}
+#| label: fig-e3-los-year
+#| fig-cap: "**The mean length of stay changed little over the decade.** Mean length of stay in days per inpatient episode, by year. Companion: @tbl-e3-los-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_e3_los_year()
+```
+
+**Most admissions of children are of mild severity.** By the severity level of the case-base package, weighted episodes are `r N$sev_mild$text` mild, `r N$sev_mod$text` moderate and `r N$sev_sev$text` severe (@fig-e4-severity-year, @tbl-e4-severity-year). The annual mild share ranges between `r N$sevy_lo$text` and `r N$sevy_hi$text`.
+
+```{r}
+#| label: fig-e4-severity-year
+#| fig-cap: "**Most admissions are of mild severity in every year.** Share of weighted inpatient episodes by severity level of the INA-CBG package (FKL23: 2 mild, 3 moderate, 4 severe), by year. Companion: @tbl-e4-severity-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_e4_severity_year()
+```
+
+### Conditions by age and sex {#sec-rq4-conditions}
+
+**Upper respiratory infection is recorded for more than half of the served children, and dental caries and diarrhoea follow with equal shares.** Among sampled children, the share with at least one claim is `r N$prev_urti$text` for upper respiratory infection (URTI), `r N$prev_caries$text` for dental caries, `r N$prev_diar$text` for diarrhoea and gastroenteritis, `r N$prev_derm$text` for dermatitis, `r N$prev_neo$text` for neonatal conditions, `r N$prev_typhoid$text` for typhoid, `r N$prev_dengue$text` for dengue and `r N$prev_pneu$text` for pneumonia (@fig-f1-cond-prev). Lower respiratory infections and diarrhoea are among the leading causes of death among children younger than five years worldwide [@gbd2018lri; @gbd2018diarrhoea], and the claims show how often the conditions bring children to Indonesian facilities.
+
+```{r}
+#| label: fig-f1-cond-prev
+#| fig-cap: "**Upper respiratory infection is recorded for more than half of the served children.** Share of sampled children with at least one claim for the condition (primary or secondary diagnosis, primary care or hospital) and the weighted number of children. Companion: @tbl-f1-cond-prev. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 11
+ex_f1_cond_prev()
+```
+
+**The age gradient of infections is steep.** URTI peaks at `r N$urti_u5$text` of children aged 1 to 4 years, and diarrhoea reaches `r N$diar_u5$text` of children aged 1 to 4 years and `r N$diar_inf$text` of infants (@fig-f2-cond-band; shares of sampled children). Pneumonia is recorded for `r N$pneu_inf$text` of infants and `r N$pneu_adol$text` of adolescents, and dental caries peaks at `r N$caries_59$text` among children aged 5 to 9 years. Neonatal conditions are recorded for `r N$neo_inf$text` of infants.
+
+```{r}
+#| label: fig-f2-cond-band
+#| fig-cap: "**Infections fall steeply with age, and neonatal conditions concentrate in infants.** Share of sampled children of each age group with at least one claim for the condition, for the eight most frequent conditions. Companion: @tbl-f2-cond-band. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 8
+ex_f2_cond_band()
+```
+
+**The two sexes differ by at most `r N$sex_maxdiff$text` percentage points in the prevalence of the eight most frequent conditions.** Boys have slightly higher claims-based prevalence of diarrhoea (`r N$diar_m$text` against `r N$diar_f$text`) and pneumonia (`r N$pneu_m$text` against `r N$pneu_f$text`), while girls have higher claims-based prevalence of dental caries (`r N$caries_f$text` against `r N$caries_m$text`) (@fig-f3-cond-sex).
+
+```{r}
+#| label: fig-f3-cond-sex
+#| fig-cap: "**The two sexes differ little in the prevalence of the eight most frequent conditions.** Share of sampled boys and girls with at least one claim for the condition. Companion: @tbl-f3-cond-sex. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 7.5
+ex_f3_cond_sex()
+```
+
+### Early-life conditions and infections {#sec-rq4-early}
+
+**The claims for conditions of the newborn fell sharply from 2016 to 2017 and are read from 2017.** The weighted claims for low birth weight (P07) fell from `r N$lbw16$text` in 2016 to `r N$lbw17$text` in 2017, and claims for the other early-life conditions fell by a similar share (@fig-f4-neonatal-year). From 2017, weighted claims for low birth weight range from `r N$lbw_lo$text` to `r N$lbw_hi$text`. Over the ten years, the sample holds `r N$n_jaund$text` children with neonatal jaundice (P59), `r N$n_asph$text` with birth asphyxia (P21), `r N$n_lbw$text` with low birth weight and `r N$n_sepsis$text` with neonatal sepsis (P36) (@tbl-f4-neonatal-year). The counts are lower bounds because the household sample under-captures infants born after the snapshot. Low-birth-weight claims record a diagnosis for a child in the scheme. The claims do not measure the prevalence of low birthweight at birth. A study estimated the worldwide prevalence at `r N$blencowe_lbw$text` of livebirths in 2015 [@blencowe2019].
+
+```{r}
+#| label: fig-f4-neonatal-year
+#| fig-cap: "**Claims for conditions of the newborn fell sharply from 2016 to 2017.** Weighted claims for low birth weight (P07), birth asphyxia (P21), neonatal sepsis (P36) and neonatal jaundice (P59) by year; the household sample under-captures infants born after the snapshot. Companion: @tbl-f4-neonatal-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.9
+ex_f4_neonatal_year()
+```
+
+**The infections of children fell in 2020 and 2021 and returned to or above the level of 2019 by 2023 or 2024.** From 2019 to 2021, the weighted number of children served for URTI fell by `r N$urti_fall$text`, for pneumonia by `r N$pneu_fall$text` and for diarrhoea by `r N$diar_fall$text` (@fig-f5-infect-year). In 2024, the weighted numbers were `r N$urti24$text` for URTI, `r N$pneu24$text` for pneumonia and `r N$diar24$text` for diarrhoea. Dengue peaked at `r N$dengue16$text` children in 2016 and reached `r N$dengue24$text` in 2024. A study in Victoria, Australia, also found fewer presentations of children with ambulatory care sensitive conditions in 2020, mainly for conditions mediated by viruses [@white2023]. The claims cannot show whether the fall in Indonesia reflects less transmission, deferred care or a change in recording.
+
+```{r}
+#| label: fig-f5-infect-year
+#| fig-cap: "**The infections of children fell in 2020 and 2021.** Weighted unique children with at least one claim in the year for upper respiratory tract infection (URTI), pneumonia, diarrhoea or dengue. Companion: @tbl-f5-infect-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.9
+ex_f5_infect_year()
+```
+
+## RQ5: How much care is preventable, and how many children die in hospital? {#sec-results-rq5}
+
+### Ambulatory care sensitive conditions {#sec-rq5-acsc}
+
+**One admission in five (`r N$acsc_pct$text`) is for a condition that primary care and immunisation could prevent.** Of the `r N$acsc_adm$text` admissions in the sample, `r N$acsc_n$text` were for ambulatory care sensitive conditions (ACSC). Diarrhoea and dehydration account for `r N$acsc_diar_share$text` of the ACSC admissions and pneumonia for `r N$acsc_pneu_share$text` (@fig-f6-acsc). Pneumonia, gastroenteritis and asthma were also the leading conditions treatable in ambulatory care among hospitalised Brazilian children [@pedraza2017]. An ACSC admission signals scope for stronger primary care and immunisation, but the claims do not show whether the child had sought care earlier.
+
+```{r}
+#| label: fig-f6-acsc
+#| fig-cap: "**Diarrhoea and dehydration account for most admissions for ambulatory care sensitive conditions.** Sampled inpatient episodes by group of ambulatory care sensitive conditions (ACSC). Companion: @tbl-f6-acsc. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11
+#| fig-height: 6.5
+ex_f6_acsc()
+```
+
+**The share of admissions for ACSC fell from `r N$acsc17$text` in 2017 to `r N$acsc21$text` in 2021 and recovered to `r N$acsc24$text` in 2024.** The shares in 2015 and 2016 were `r N$acsc15$text` and `r N$acsc16$text`, and the series before 2017 carries the limitation in @sec-data-checks (@tbl-f6-acsc). The fall in 2020 and 2021 coincides with the fall in children served for infections (@fig-f5-infect-year).
+
+### Vaccine-preventable admissions {#sec-rq5-vpd}
+
+**Vaccine-preventable diagnoses account for at least `r N$vpd_pct$text` of the admissions of children.** The sample holds `r N$vpd_n$text` admissions with a pneumonia or vaccine-preventable code among `r N$acsc_adm$text` admissions (@fig-f8-vpd-fraction). The share is a lower bound and a proxy from codes. The proxy measures neither vaccination status nor vaccine effectiveness.
+
+```{r}
+#| label: fig-f8-vpd-fraction
+#| fig-cap: "**Vaccine-preventable diagnoses account for a small share of admissions.** Share of sampled inpatient episodes with a pneumonia or vaccine-preventable code (J13 to J18, A33 to A37, B05, B06, B26 and A80). The share is a proxy from codes and not a vaccination status, and a lower bound. Companion: @tbl-f8-vpd-fraction. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11
+#| fig-height: 4
+ex_f8_vpd_fraction()
+```
+
+**Immunisation visits recorded in claims rose from `r N$imm15$text` in 2015 to `r N$imm24$text` in 2024, and vaccine-preventable admissions in 2024 (`r N$vpda24$text`) exceed the admissions of 2017 (`r N$vpda17$text`).** The two weighted series appear together in @fig-f8-vpd-year. The immunisation visits in the claims are far fewer than the immunisation children receive. The programme delivers most vaccines through integrated health posts outside the claims. The claims record immunisation for `r N$prev_imm$text` of sampled children. The national programme reported coverage of `r N$nurina_pre$text` of infants before the pandemic, `r N$nurina_y1$text` in the first pandemic year and `r N$nurina_y2$text` in the second [@nurina2026]. The rise in vaccine-preventable admissions after 2021 is compatible with an immunisation gap during the pandemic years, but the claims cannot test the link.
+
+```{r}
+#| label: fig-f8-vpd-year
+#| fig-cap: "**Immunisation visits and vaccine-preventable admissions both rose after 2021.** Weighted children with an immunisation visit (Z23 to Z27) and weighted vaccine-preventable admissions, by year. The chain is descriptive and does not estimate an effect. Companion: @tbl-f8-vpd-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 6.5
+ex_f8_vpd_year()
+```
+
+### Deaths in hospital {#sec-rq5-deaths}
+
+**Hospital deaths recorded as the discharge status of a claim are concentrated in the youngest children.** Over ten years, infants accounted for `r N$deaths_inf$text` weighted deaths, or `r N$deaths_inf_share$text` of all weighted deaths, and children younger than five years accounted for `r N$deaths_u5$text` (@tbl-f7-mort-year), while infants are `r N$inf_cohort$text` of the cohort. Weighted deaths numbered `r N$death16$text` in 2016 and `r N$death17$text` in 2017, and `r N$death24$text` in 2024 (@fig-f7-mort-year). Deaths fell sharply from 2016 to 2017 while inpatient episodes fell slightly (@sec-data-checks), and the series is read from 2017. Deaths before admission and deaths in the community are absent from the claims, so the claims give no infant or under-five mortality rate.
+
+```{r}
+#| label: fig-f7-mort-year
+#| fig-cap: "**Deaths recorded in hospital fell after 2016.** Weighted episodes with death as the discharge status (FKL14 equal to 3), by year; deaths before admission and in the community are not recorded. Companion: @tbl-f7-mort-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_f7_mort_year()
+```
+
+## RQ6: How many children carry several conditions, and what do the children cost? {#sec-results-rq6}
+
+**Three in ten children carry two or more monitored conditions.** The weighted shares of children by number of monitored condition groups are `r N$nc0$text` with none, `r N$nc1$text` with one, `r N$nc2$text` with two, `r N$nc3$text` with three and `r N$nc4$text` with four or more (@fig-g1-ncond-dist). Together, `r N$nc2plus$text` carry two or more.
+
+```{r}
+#| label: fig-g1-ncond-dist
+#| fig-cap: "**Three in ten children carry two or more monitored conditions.** Weighted share of children by the number of the 23 monitored condition groups with a claim. Companion: @tbl-g1-ncond-dist. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.8
+ex_g1_ncond_dist()
+```
+
+**The layered burden falls steeply with age.** Infants average `r N$ncm_inf$text` conditions against `r N$ncm_adol$text` for adolescents, and `r N$nc2p_inf$text` of infants carry two or more conditions against `r N$nc2p_adol$text` of adolescents (@fig-g2-ncond-band; sample). The age group is the age at the earliest claim, and the count covers the whole record.
+
+```{r}
+#| label: fig-g2-ncond-band
+#| fig-cap: "**The number of monitored conditions falls with age.** Mean number of monitored condition groups per child by age group at the earliest claim. Sample. Companion: @tbl-g2-ncond-band. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_g2_ncond_band()
+```
+
+**Upper respiratory infection and diarrhoea occur together more often than any other pair.** Of the weighted children, `r N$co_urti_diar$text` have both, but the other pairs of the eight commonest conditions are rarer: URTI and dengue at `r N$co_urti_dengue$text`, URTI and pneumonia at `r N$co_urti_pneu$text` and diarrhoea and pneumonia at `r N$co_diar_pneu$text` (@fig-g4-cooccur). The infection cluster is the tightest of the eight conditions.
+
+```{r}
+#| label: fig-g4-cooccur
+#| fig-cap: "**Upper respiratory infection and diarrhoea occur together more often than any other pair.** Weighted share of children with both conditions; the diagonal gives the weighted share of children with one condition. Companion: @tbl-g4-cooccur. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 7.0
+ex_g4_cooccur()
+```
+
+**Children with two or more conditions cost the scheme `r N$cost_ratio$text` times as much per child as children with none or one.** Mean verified spending per child is Rp`r N$cost_1$text` for children with none or one condition and Rp`r N$cost_2$text` for children with two or more (@fig-g3-cost-split; weighted). The weighted share ever admitted was `r N$inp_1$text` among children with none or one condition and `r N$inp_2$text` among children with two or more.
+
+```{r}
+#| label: fig-g3-cost-split
+#| fig-cap: "**Children with two or more conditions cost more than twice as much per child.** Mean verified spending (FKL48) per child with a verified amount, for children with none or one monitored condition and children with two or more. Weighted. Companion: @tbl-g3-cost-split. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.0
+ex_g3_cost_split()
+```
+
+## RQ7: What does the scheme spend on the hospital care of children? {#sec-results-rq7}
+
+**Spending on the verified amount rose from IDR `r N$cost15$text` billion in 2015 to IDR `r N$cost24$text` billion in 2024.** The weighted projection reached a low of IDR `r N$cost20$text` billion in 2020, and the sample alone records IDR `r N$cost24_ins$text` billion in 2024 (@fig-h1-cost-year, @tbl-h1-cost-year). The ten-year total is IDR `r N$cost_total$text` billion. Spending rose `r N$cost_fold$text`-fold while the mean cost per claim fell from Rp`r N$mc15$text` in 2015 to Rp`r N$mc24$text` in 2024. Sampled claim counts were `r N$claims15$text` in 2015 and `r N$claims24$text` in 2024, so growth comes from the number of claims.
+
+```{r}
+#| label: fig-h1-cost-year
+#| fig-cap: "**Hospital spending on children rose from 2015 to 2024 with a fall in 2020.** Weighted national projection of the verified amount (FKL48), rupiah trillion, by year. Companion: @tbl-h1-cost-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_h1_cost_year()
+```
+
+**Admissions take most of the spending.** The inpatient share of verified spending was `r N$setting_inp24$text` in 2024, and the weighted inpatient spending was IDR `r N$setting_inp24_bn$text` billion against IDR `r N$setting_out24_bn$text` billion for outpatient care (@fig-h2-cost-setting-year).
+
+```{r}
+#| label: fig-h2-cost-setting-year
+#| fig-cap: "**Admissions take most of the spending.** Weighted verified amount (FKL48), rupiah billion, by setting and year. Companion: @tbl-h2-cost-setting-year. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_h2_cost_setting_year()
+```
+
+**Spending per child is highest for infants and falls with age.** Mean spending per child with a verified amount is Rp`r N$band_inf$text` for infants, Rp`r N$band_u5$text` for children aged 1 to 4 years and Rp`r N$band_adol$text` for adolescents (@fig-h3-cost-band). Children aged 1 to 4 years account for the largest total, IDR `r N$band_u5_tot$text` billion.
+
+```{r}
+#| label: fig-h3-cost-band
+#| fig-cap: "**Spending per child is highest for infants.** Mean verified spending (FKL48) per child with a verified amount over the ten years, rupiah, by age group. Companion: @tbl-h3-cost-band. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 6.2
+ex_h3_cost_band()
+```
+
+**Java accounts for `r N$island_java$text` of the spending, and the mean spending per child is lowest in Maluku and Papua.** The ten-year total is IDR `r N$island_java_bn$text` billion in Java, and the mean per child is Rp`r N$island_java_mean$text` in Java against Rp`r N$island_mp_mean$text` in Maluku and Papua (@fig-h4-cost-island).
+
+```{r}
+#| label: fig-h4-cost-island
+#| fig-cap: "**Java accounts for most of the spending.** Weighted verified amount (FKL48) over 2015 to 2024, rupiah billion, by island of residence. Companion: @tbl-h4-cost-island. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 5.8
+ex_h4_cost_island()
+```
+
+**Spending is concentrated in a few children.** The costliest 1% of children account for `r N$par1$text` of the spending, the costliest 10% account for `r N$par10$text` and the costliest 20% account for `r N$par20$text` (@tbl-h5-cbg-top). The packages with the most claims are minor chronic disease, minor acute disease, rehabilitation procedures and dental procedures (@fig-h5-cbg-top), and the minor chronic disease package alone accounts for IDR `r N$cbg_first_bn$text` billion of the weighted verified spending.
+
+```{r}
+#| label: fig-h5-cbg-top
+#| fig-cap: "**Packages for minor chronic and acute disease, rehabilitation and dental procedures have the most claims.** The 12 INA-CBG groups with the most claims for children (sample); groups known only by a numeric code are not drawn. Companion: @tbl-h5-cbg-top. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 11.0
+#| fig-height: 6.2
+ex_h5_cbg_top()
+```
+
+## RQ8: Is the care that children receive equal? {#sec-results-rq8}
+
+### Membership segments {#sec-rq8-segments}
+
+**Children of the wage-earner and non-worker segments are served at higher rates than children of the subsidised segments.** The served rate per 1,000 child members by segment is `r N$seg_nw$text` for non-workers, `r N$seg_ppu$text` for PPU, `r N$seg_pbpu$text` for PBPU, `r N$seg_apbn$text` for PBI APBN and `r N$seg_apbd$text` for PBI APBD (@fig-i5-served-rate-seg). The PPU rate is `r N$ppu_apbd_ratio$text` times the PBI APBD rate, and the self-paying segment's rate is `r N$icl_ratio$text` times the mean rate of the two subsidised segments. The direction matches that of the inverse care law, under which care availability varies inversely with the need of the population served [@hart1971]. Part of the self-paying segment's gap may reflect enrolment at the time of need, and the claims cannot separate the two explanations.
+
+```{r}
+#| label: fig-i5-served-rate-seg
+#| fig-cap: "**The self-paying segment is served at a higher rate than the subsidised segments, and the wage-earner segment at a still higher rate.** Children served per 1,000 child JKN members of the same segment, with the membership segment as the proxy of socioeconomic position. Subsidised segments (PBI APBN and PBI APBD) against the other segments. Companion: @tbl-i5-served-rate-seg. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 6
+ex_i5_served_rate_seg()
+```
+
+**Children of the self-paying, wage-earner and non-worker segments are admitted more often than children of the subsidised segments.** @fig-i2-equity-segment repeats the segment rates for sampled children. The weighted share of children ever admitted is `r N$ses_pbpu$text` in PBPU, `r N$ses_ppu$text` in PPU and `r N$ses_nw$text` in non-workers, against `r N$ses_apbd$text` in PBI APBD and `r N$ses_apbn$text` in PBI APBN (@fig-i6-ses-gradient). For segment and admission, the chi-square statistic is `r N$chisq$text`, and Cramer's V is `r N$cramer$text`, indicating a small, statistically significant gradient.
+
+```{r}
+#| label: fig-i2-equity-segment
+#| fig-cap: "**Children of the subsidised segments are served at lower rates.** Children served per 1,000 child members by membership segment; PBI is the segment subsidised by government. Companion: @tbl-i2-equity-segment. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_i2_equity_segment()
+```
+
+```{r}
+#| label: fig-i6-ses-gradient
+#| fig-cap: "**Children of the subsidised segments are admitted less often.** Weighted share of children ever admitted, by membership segment. The chi-square test of segment against admission is significant and the effect is small. Companion: @tbl-i6-ses-gradient. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 5.5
+ex_i6_ses_gradient()
+```
+
+**The concentration indices are positive, so use of care is concentrated in the higher-ranked segments, and the admission index is the largest.** The concentration index is `r N$ci_visits$text` for visits, `r N$ci_inp$text` for being ever admitted and `r N$ci_ncond$text` for the count of conditions (@fig-i6-conc-index) [@wagstaff1991]. The segment ranking is a proxy for socioeconomic position and not for household wealth. A positive index for admissions agrees with a survey finding for the scheme that subsidised members were less likely than self-paying members to visit hospitals. Primary-care use did not differ by insurance status in the survey [@cheng2025].
+
+```{r}
+#| label: fig-i6-conc-index
+#| fig-cap: "**The concentration indices are positive for visits, admissions and the count of conditions.** Concentration index of child health care use with children ranked by membership segment, a proxy of socioeconomic position and not household wealth; a positive index means concentration in the higher-ranked segments. Companion: @tbl-i6-conc-index. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 5.5
+ex_i6_conc_index()
+```
+
+**The age composition does not explain the gap between segments.** The age-standardised ratio of every segment lies between `r N$std_lo$text` and `r N$std_hi$text` (@fig-i7-age-std-seg). The ratios come from an earlier calculation of the same data. The report did not recalculate the ratios because the standard population weights were not retained. The narrow ratio is expected for a population limited to ages 0 to 17 years.
+
+```{r}
+#| label: fig-i7-age-std-seg
+#| fig-cap: "**Age composition does not explain the gap between segments.** Age-standardised ratio of each segment (age composition of the segment relative to the cohort, standardised to the 2020 Indonesian population); the values are from an earlier calculation of the same data, not recomputed for this report. Companion: @tbl-i7-age-std-seg. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 6
+ex_i7_age_std_seg()
+```
+
+**The representation index shows which groups are under-represented among the served children.** Infants are over-represented `r N$ri_inf$text` times and non-workers `r N$ri_nw$text` times, while children of Maluku and Papua have an index of `r N$ri_mp$text`, adolescents `r N$ri_adol$text`, children of 10 to 14 years `r N$ri_young_adol$text` and PBI APBD members `r N$ri_apbd$text` (@fig-i1b-repr-index). The groups below one are the targets of outreach, and the index compares the served share with the share of child members and does not measure need.
+
+```{r}
+#| label: fig-i1b-repr-index
+#| fig-cap: "**Infants and non-workers are over-represented among served children, and children of Maluku and Papua are under-represented.** Representation index: share of the group among served children divided by the share among child JKN members; values above one mean over-representation. Companion: @tbl-i1b-repr-index. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 11
+ex_i1b_repr_index()
+```
+
+### Islands {#sec-rq8-islands}
+
+**Children of Java make `r N$vis_java$text` visits per served child over the decade and children of Maluku and Papua make `r N$vis_mp$text`.** The mean visits per served child fall from Java to Maluku and Papua by a factor of `r N$vis_ratio$text` (@fig-i3-equity-island; sample). The share of children ever admitted is similar across the islands, from `r N$isl_inp_lo$text` to `r N$isl_inp_hi$text`, so the gap lies in the volume of care and not in the severity. The gap in care intensity agrees with the gap in the served rate between provinces (@sec-rq2-geo), and the claims cannot separate access from need.
+
+```{r}
+#| label: fig-i3-equity-island
+#| fig-cap: "**Children of Java make the most visits per served child, and children of Maluku and Papua the fewest.** Mean visits per served child over the ten years, by island of residence. Sample. Companion: @tbl-i3-equity-island. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12.0
+#| fig-height: 6.2
+ex_i3_equity_island()
+```

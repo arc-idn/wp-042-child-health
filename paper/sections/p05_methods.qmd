@@ -1,0 +1,31 @@
+# Methods {#sec-methods}
+
+## Units, weights and denominators {#sec-methods-units}
+
+**The unit of analysis is the child, counted once in a year or once over the ten years. Every count is weighted unless the text says otherwise.** Annual counts of children served include each child once per year. Counts by province, island, membership segment and age group include each child once over the ten years. A claim, visit or episode is a single service event and the unit for volume. An inpatient episode is a single admission and the unit for length of stay, severity and deaths. Each table and figure states the unit.
+
+**Rates per 1,000 child members divide the children served over the ten years by the child members of the same group.** The numerator counts each child once over the decade. The denominator counts weighted child members of the group in the member file, so the rates are cumulative. Rates are capped at 1,000 and cannot be compared with an annual rate. The paper reports no national annual rate because no verified source gives scheme membership for each year (@sec-data-checks). Cohort weights range from `r N$w_min$text` to `r N$w_max$text`, with a median of `r N$w_med$text`, so one sampled child in a thinly sampled stratum can represent a large weighted count. The paper treats a weighted figure based on fewer than about thirty sampled children as an order of magnitude. The companion tables show the sampled count beside the weighted figure.
+
+## Measures {#sec-methods-measures}
+
+**The measures follow the questions.** The weighted children served in a year show the scale of use, and the level of the first observed contact describes the pathway. Referral measures include the share of hospital contacts with a recorded primary-care referral (field FKP02) and referring facility type (FKL28). Referral measures also compare the referring facility's district (FKL25 and FKL26) with the serving hospital's district (FKL05 and FKL06). The district of residence of the member (PSTV09 and PSTV10), compared with the district of the hospital, describes the child’s travel. Length of stay is days from admission to discharge on an inpatient claim. Severity is the INA-CBG severity level (FKL23). Prevalence of a condition is the share of served children with at least one claim for the condition. Layered burden is a child's count of monitored condition groups. The co-occurrence of two conditions is the share of children with both. A preventable admission is an inpatient episode with a diagnosis in the ACSC groups. A vaccine-preventable admission is an episode with a pneumonia or vaccine-preventable code. A missing diagnosis field is treated as no diagnosis and not as a hit.
+
+## Spending on the verified amount {#sec-methods-cost}
+
+**Every rupiah figure is the verified amount (FKL48), the amount that BPJS Kesehatan verified, and not the amount claimed by the hospital (FKL47).** A claim enters a spending table only if the verified amount exceeds zero, and a missing amount is not a zero. The weighted amount projects the sample to the scheme with the weight of the claim, and the paper reads the weighted amount as an order of magnitude on the scale of the sample. Mean cost per child divides verified spending by the number of children with a verified amount above zero. Children recorded only in primary care enter the group counts but do not enter the mean. The paper compares nominal amounts across years without adjusting for prices.
+
+## Measures of inequality {#sec-methods-equity}
+
+**The paper examines inequality across membership segments, provinces and islands, and the claims contain no information on household wealth.** The membership segment is the only proxy of socioeconomic position. The segments are the salaried segment (PPU), the self-paying informal segment (PBPU), non-workers, and the segments subsidised by the national budget (PBI APBN) and by regional budgets (PBI APBD). The served rate of a segment is the weighted children served per 1,000 weighted child members of the segment. The representation index divides a group's share among served children by the group's share among all child members, and values above one indicate over-representation. The concentration index ranks children by segment, from PBI APBN through PBI APBD, PBPU and PPU to non-workers, and a positive index indicates concentration of the measure in higher-ranked segments [@wagstaff1991]. The age-standardised ratio compares the age composition of each segment with the age composition of the cohort. The paper uses a chi-square test for the gradient in the share of children ever admitted and reports Cramer's V as the effect size.
+
+## Inference and assumptions {#sec-methods-inference}
+
+**The analysis is descriptive, and the paper quotes no intervals.** The variable contract lists neither the primary sampling unit nor the stratum, so a design-based variance cannot be computed. Every statement about a group with less service describes a difference in recorded contact. The data cannot separate disease, access, diagnosis, coding and claim completeness. Each comparison between two numbers rests on the size of the difference and the sampled count shown beside the number. @tbl-reading explains what each kind of number supports.
+
+```{r}
+#| label: tbl-reading
+#| tbl-cap: "What each class of number in the paper can bear"
+t_reading()
+```
+
+*Note.* The checks in @sec-data-checks determine the first rows. *Source:* this study.

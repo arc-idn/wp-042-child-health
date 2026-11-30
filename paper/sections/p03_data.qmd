@@ -1,0 +1,55 @@
+# Data {#sec-data}
+
+## Source, cohort and weights {#sec-data-cohort}
+
+**The paper uses the regular sample of the BPJS Kesehatan Sample Data, a one per cent household sample of members, for 2015 to 2024.** Only the regular sample contains both primary-care (FKTP) and hospital (FKRTL) claims for the same members. The sample data include a separate child cohort, but the analysis uses the regular sample because only the regular sample holds primary-care and hospital claims together. The member file records date of birth, sex, membership segment, ward class and residence. The claim files record dates, diagnoses coded in ICD-10, the INA-CBG package for hospital claims, length of stay, discharge status and amounts. Every count is weighted with the sample weight of the member (variable PSTV15), which projects the sample to all members.
+
+**A child is a member aged 0 to 17 years in the year of service, with at least one primary-care or hospital claim between 2015 and 2024.** Age is the year of service minus the year of birth (PSTV03). A member can therefore contribute claims in infancy and later in childhood or adolescence. The flow from sampled child members to the cohort appears in @tbl-cohort-flow. The cohort holds `r N$n_cohort$text` children, with a weighted total of `r N$w_cohort$text` unique children over the ten years. The first row counts the `r N$n_member_child$text` sampled members aged 0 to 17 years in 2024. The row provides a comparison of scale and cannot serve as the cohort denominator because the cohort includes members who were children at the time of service and are older in 2024.
+
+```{r}
+#| label: tbl-cohort-flow
+#| tbl-cap: "Flow from sampled child members to the cohort, unit is unique children (sample)"
+tb_cohort_flow()
+```
+
+*Note.* Primary care and hospital are the two levels at which the child was recorded. The two groups overlap. *Source:* BPJS Kesehatan Sample Data, regular sample, 2015-2024.
+
+**The household sample under-captures infants.** A child born after the snapshot of the sample is not drawn, so the cohort holds fewer infants than the population of infants. Infants account for `r N$inf_cohort$text` of the cohort and `r N$inf_genpop$text` of child members in the general population. The under-capture of infants qualifies the interpretation of infant figures (@sec-data-checks). The age groups are infants (younger than one year), children aged 1 to 4, 5 to 9 and 10 to 14 years, and adolescents aged 15 to 17 years.
+
+## Definitions and measures {#sec-data-defs}
+
+**A first contact is a child's earliest-dated claim within the study window.** When primary-care and hospital claims share a date, the contact counts as primary care. The first observed contact is not the first contact of life, because the window starts in 2015 and the sample starts to follow a child only at the first claim.
+
+**The paper measures hospital volume in claims and inpatient episodes.** A claim, visit or episode is a single service event. An inpatient episode is one admission and the unit for length of stay and severity. Admission severity is the claim's INA-CBG severity level (FKL23: 2 mild, 3 moderate, 4 severe). Hospital deaths are admissions with death as the discharge status (FKL14 equal to 3).
+
+**The analysis monitors conditions in 23 groups of ICD-10 codes, counted from the primary or secondary diagnosis of any primary-care or hospital claim.** The groups cover upper respiratory tract infection (URTI), diarrhoea and gastroenteritis, pneumonia, dengue, typhoid, dental caries, dermatitis, asthma, otitis media, tuberculosis, anaemia, malnutrition, epilepsy, febrile seizure, congenital anomaly, immunisation, and the early-life conditions low birth weight, birth asphyxia, neonatal sepsis and neonatal jaundice. Each child counts once per group. A child's count of monitored conditions is the number of groups with at least one claim over the ten years.
+
+**Ambulatory care sensitive conditions (ACSC) are the diagnoses for which good primary care and immunisation should prevent an admission.** The paper uses six groups: diarrhoea and dehydration, pneumonia, infection of the ear, nose and throat, asthma, urinary tract infection and the vaccine-preventable diseases. The share of vaccine-preventable admissions uses a narrower code list: pneumonia (J13 to J18) and tetanus, diphtheria, measles, mumps and polio (A33 to A37, B05, B06, B26 and A80). The share is a proxy from codes, not a verified vaccination status.
+
+**Every rupiah figure is the verified amount (FKL48), the amount that BPJS Kesehatan verified, and not the amount claimed by the hospital.** A claim enters a spending table only when the verified amount is above zero.
+
+## What the data checks found {#sec-data-checks}
+
+**The stable subcohort shows the extent of accrual bias in the cohort.** A longer claim record gives a child more chances to have a code recorded, so the share of children with a condition rises with record length. The stable subcohort holds the `r N$n_stable$text` children observed in 2019 or earlier and again in 2022 or later. In the stable subcohort `r N$stab_inp$text` of the children had an inpatient stay and `r N$stab_urti$text` had a URTI, compared with `r N$all_inp$text` and `r N$all_urti$text` in the whole cohort (@fig-a5-stable-sub, @tbl-a5-stable-sub). The gap limits what can be inferred from the composition of the whole cohort, so the paper interprets the prevalence of a condition as the share of served children with at least one claim.
+
+```{r}
+#| label: fig-a5-stable-sub
+#| fig-cap: "**Children observed across the whole window carry more codes than the whole cohort.** Share of children with an inpatient stay, or with a claim for the condition, among all children and among the stable subcohort of 2019 to 2022 (children observed in 2019 or earlier and again in 2022 or later). Companion: @tbl-a5-stable-sub. Source: BPJS Kesehatan Sample Data, regular sample, 2015-2024; weighted by PSTV15."
+#| fig-width: 12
+#| fig-height: 7.5
+ex_a5_stable_sub()
+```
+
+**Five tables rebuilt from raw hospital records reproduce the values of an earlier calculation of the same data.** The claims were first cleaned and counted into summary tables, so the analysis rebuilt five tables in R from the children's raw hospital records. The rebuilt tables cover the type of referring facility, geography of referral, district of residence against district of hospital, hospital care in another province, and the immunisation chain. The rebuilt tables reproduce `r N$raw_match$text` of `r N$raw_of$text` values from the earlier calculation. Shares in the two geography tables differ by at most 0.05 percentage points. The analysis rebuilt other tables missing from the summary tables in R from the patient table. The additional tables covered the stable subcohort, co-occurrence of conditions, cost by number of conditions, rates by segment, three concentration indices, representation index, provinces with the lowest rates and consistency checks. Sample sizes, segment rates, visit and inpatient concentration indices, and the chi-square statistic agree with the earlier calculation. The age-standardised ratios in @fig-i7-age-std-seg cannot be recomputed because the weights of the standard population were not kept. The figure shows the values from the earlier calculation without recalculation.
+
+**The summary tables passed `r N$val_ok$text` of `r N$val_n$text` arithmetic checks.** The checks in @tbl-validator cover whether the strata add up to the cohort, weighted counts are at least as large as sample counts, the percentages for each characteristic in @tbl-table1 add up to about 100, the cohort is at least as large as the inpatient group, spending shares are monotone, and the prevalence of every condition lies between 0 and 100.
+
+```{r}
+#| label: tbl-validator
+#| tbl-cap: "Consistency checks of the summary tables"
+tb_validator()
+```
+
+*Note.* An OK status indicates a passed check. *Source:* this study.
+
+**Recording of the referral link, diagnosis fields and discharge status varies by year.** The primary-care referral field is consistently populated only from about 2018 and is almost never populated for inpatient care (@sec-rq3-referral). The weighted count of claims for low birth weight fell by `r N$lbw_drop1617$text` from 2016 to 2017. Weighted counts of vaccine-preventable admissions and hospital deaths are also much higher in 2015 and 2016 than in 2017. By contrast, the number of inpatient episodes in the sample fell by only `r N$inp_drop1617$text` from 2016 to 2017. The paper therefore interprets the series from 2017 onwards (@sec-rq4-early, @sec-rq5-vpd, @sec-rq5-deaths). No verified source gives annual scheme membership. The paper reports weighted numbers of children without dividing national numbers by annual child membership.

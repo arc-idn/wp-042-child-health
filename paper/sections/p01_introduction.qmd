@@ -1,0 +1,28 @@
+# Introduction {#sec-intro}
+
+## Child health and the national health insurance
+
+**Child deaths have a few predominant causes, chiefly infections or complications of birth.** In 2019, an estimated `r N$perin_deaths$text` million children younger than five years died worldwide, mainly from complications of preterm birth (`r N$perin_preterm$text`), lower respiratory infections (`r N$perin_lri$text`), intrapartum-related events (`r N$perin_intra$text`) and diarrhoea (`r N$perin_diar$text`) [@perin2022]. Vaccine-preventable causes accounted for `r N$perin_vpd$text` of the deaths [@perin2022]. The Global Burden of Disease Study 2016 attributed `r N$gbd_lri_deaths$text` deaths of children younger than five years to lower respiratory infections [@gbd2018lri]. The study attributed `r N$gbd_diar_deaths$text` deaths to diarrhoea, the fifth leading cause of death in the same age group [@gbd2018diarrhoea]. Among hospitalised Brazilian children, the leading conditions treatable in ambulatory care were pneumonia, gastroenteritis and asthma. Admissions for pneumonia, gastroenteritis or asthma are read as a signal of primary-care quality [@pedraza2017].
+
+**A large share of the risk of child death falls in the first month of life, and small size at birth is the strongest marker.** Worldwide, about `r N$lawn_neo$text` million neonatal deaths occur each year. Small size at birth is the biggest risk factor for more than `r N$lawn_small$text` of neonatal deaths [@lawn2014]. In 2015, the worldwide prevalence of low birthweight was `r N$blencowe_lbw$text`, corresponding to `r N$blencowe_n$text` million livebirths [@blencowe2019]. The World Health Organization's Integrated Management of Childhood Illness (IMCI) strategy trains facility staff to treat common infections in children. A Cochrane review found a mortality risk ratio of `r N$gera_rr$text` in a Bangladeshi trial, but the confidence interval included no effect [@gera2016].
+
+**The national health insurance scheme covers most Indonesian children, and little is known from JKN claims about how the scheme serves children.** The social security agency BPJS Kesehatan has operated the *Jaminan Kesehatan Nasional* (JKN) scheme since 2014 [@agustina2019; @mboi2018]. Earlier work on the JKN sample data described typhoid fever in primary care and hospitals and found the highest prevalence among children younger than five years [@oktaria2026]. A study of the 2023 sample compared hospitalisation rates for children aged 0 to 14 years and adults aged 25 to 34 years. The adjusted rate of acute potentially preventable hospitalisations was `r N$solikha_irr_acute$text` times the rate for adults aged 25 to 34 years. The adjusted rate of vaccine-preventable hospitalisations was `r N$solikha_irr_vpd$text` times the rate for adults aged 25 to 34 years [@solikha2026]. A child-health programme manager at the Ministry of Health or a benefits manager at BPJS Kesehatan needs one account of child health under the scheme. The account follows the same children from primary care to hospital over ten years.
+
+## What claims can and cannot show
+
+**Claims describe only children who reach a covered service.** A child appears in claims only when a facility records a diagnosis and submits a claim. Children who never seek care, receive treatment outside the scheme, or have a diagnosis that is never coded are absent. Every figure therefore describes a served population, not community disease burden. Without anthropometry in claims, the analysis cannot measure stunting or wasting. Community deaths do not appear in claims, so the under-five mortality rate cannot be computed. Most immunisation takes place through programmes and integrated health posts (*posyandu*) outside claims. Claims therefore record only part of the immunisation children receive.
+
+**The BPJS Kesehatan Sample Data support a national description of the care JKN pays for.** The data include sampled members and claims from sampled members for 2015 to 2024. Weights project the sample to all members [@fatimah2025]. The paper uses the regular sample, a one per cent household sample, because only the regular sample holds both primary-care and hospital claims. The paper follows the same children through both levels for ten years.
+
+## Research questions
+
+The paper answers eight questions. Each question has one results section and links to the hypotheses in @sec-framework.
+
+1. **Size and trend.** How many children does JKN serve each year, and how has the number changed from 2015 to 2024?
+2. **Profile and geography.** Who are the served children by age, sex and island, and where do the children live?
+3. **Pathway.** At what level of care do children first encounter the scheme, how do children reach a hospital and how far do children travel?
+4. **Reasons for care.** Which conditions bring children to primary care and to hospital, and how do the volume of care, the length of stay and the severity of admissions change?
+5. **Preventable care and deaths.** How many admissions are for conditions that primary care or immunisation could prevent, and how many children die in hospital?
+6. **Layered burden.** How many children carry several conditions at once, and what do the children cost the scheme?
+7. **Spending.** What does the scheme spend on the hospital care of children, for which services, for which children and where?
+8. **Inequality.** Is the care that children receive equal between membership segments and between provinces?

@@ -1,0 +1,49 @@
+# Discussion {#sec-discussion}
+
+## Principal findings {#sec-discussion-main}
+
+**JKN serves a rapidly growing number of children, and four in five children enter care through primary care.** The weighted children served rose `r N$w_fold$text`-fold from 2015 to 2024, after falling `r N$pand_drop$text` during the pandemic years. Of the children, `r N$entry_fktp$text` enter at primary care, and primary-care visits rose `r N$fktp_fold$text`-fold. Infants are the exception. Among infants, `r N$inf_entry_inp$text` enter through an inpatient stay. Infants also have the longest stays and the highest spending per child. Over the ten years, infants account for `r N$deaths_inf$text` weighted hospital deaths.
+
+**Infections and newborn care explain most use of care, and one admission in five is for a condition primary care and immunisation could prevent.** URTI, diarrhoea and dental disorders lead in primary care, while fever, diarrhoea and newborn conditions lead among admissions. Ambulatory care sensitive conditions (ACSC) account for `r N$acsc_pct$text` of admissions. Diarrhoea, pneumonia and birth complications appear in the claims and are also among the leading causes of death worldwide for children younger than five years [@perin2022].
+
+**Hospital spending rose `r N$cost_fold$text`-fold in ten years, admissions take three quarters of spending, and a small share of children absorbs half of spending.** Spending rose from IDR `r N$cost15$text` billion to IDR `r N$cost24$text` billion. Inpatient care accounts for `r N$setting_inp24$text` of spending. The costliest 10% of children account for `r N$par10$text`. Children with two or more conditions cost `r N$cost_ratio$text` times as much as children with fewer conditions.
+
+**Children's recorded care differs between membership segments and provinces.** The served rate for PPU is `r N$ppu_apbd_ratio$text` times the rate for PBI APBD. The rate in DKI Jakarta is `r N$ratio_best_papua$text` times the rate in Papua. Children in Maluku and Papua cross a provincial border for hospital care `r N$out_ratio$text` times as often as children in Java.
+
+## Comparison with other studies {#sec-discussion-compare}
+
+**The pattern of conditions agrees with the global causes of child mortality and with the earlier work on the JKN sample.** The weighted claims identify upper respiratory infection, diarrhoea and pneumonia as infections that bring children to care. The Global Burden of Disease Study also ranks lower respiratory infections and diarrhoea among the leading causes of death in children younger than five years [@gbd2018lri; @gbd2018diarrhoea]. An analysis of the 2023 sample found the adjusted rate of acute potentially preventable hospitalisations among children aged 0 to 14 to be `r N$solikha_irr_acute$text` times the rate among adults aged 25 to 34 years. The same analysis found that the rate of vaccine-preventable hospitalisations was `r N$solikha_irr_vpd$text` times the rate among adults aged 25 to 34 years [@solikha2026]. The analysis also found the lowest rates of potentially preventable hospitalisations in Papua [@solikha2026]. The claims record typhoid fever for `r N$prev_typhoid$text` of the sampled children. A study using the same data source found typhoid fever most prevalent among children younger than five years [@oktaria2026].
+
+**The use of hospital care by segment agrees with a survey of the scheme.** A survey of `r N$cheng_n$text` people found subsidised members and uninsured people less likely than self-paying members to visit public and private hospitals. Primary-care use did not differ by insurance status [@cheng2025]. The claims show the same pair of findings for children: most children in every segment enter at primary care, while the admission gradient favours the self-paying segment (@sec-rq8-segments).
+
+**The fall in service use in 2020 and 2021 agrees with the international review and the Indonesian immunisation programme.** A systematic review of studies from `r N$moy_countries$text` countries found a median reduction in services of `r N$moy_all$text` [@moynihan2021]. Coverage under the national immunisation programme fell to `r N$nurina_y1$text` in the first pandemic year [@nurina2026]. Victoria, Australia, also reported a fall in paediatric presentations for ACSC in 2020 [@white2023].
+
+## Interpretation by hypothesis {#sec-discussion-hyp}
+
+**The claims agree with all seven hypotheses. The agreement is descriptive because the hypotheses were written after earlier results from the same data had been seen.** @tbl-hypothesis-reading compares each hypothesis with the evidence.
+
+```{r}
+#| label: tbl-hypothesis-reading
+#| tbl-cap: "The seven hypotheses read against the evidence of the Results"
+t_hyp_reading()
+```
+
+*Note.* The comparison describes recorded contact without testing the hypotheses. *Source:* this study.
+
+## Limitations {#sec-discussion-limits}
+
+**Every figure describes a served population, and the claims cannot measure the burden of disease in the community.** Claims do not record children who do not reach a facility, immunisation delivered outside the claims or deaths outside hospital. The claims lack the anthropometry needed to measure stunting and wasting.
+
+**The household sample under-captures infants born after the snapshot, and the cohort is accrual-biased.** Infant counts and counts of early-life conditions are lower bounds. The stable subcohort carries more codes than the whole cohort (@sec-data-checks). In the condition tables, age group refers to age at the earliest claim.
+
+**The recording of referral links, diagnoses and discharge status changed over the years, so the 2015 and 2016 series require care.** Counts of neonatal conditions, vaccine-preventable admissions and hospital deaths are higher in 2015 and 2016 than in 2017. Inpatient volume does not explain the difference. The recorded referral before 2018 is a lower bound.
+
+**The paper's shares use two bases: sampled children or claims, and weighted children.** Each caption states the basis. A share of sampled children gives more weight to strata sampled at a higher rate, so the two bases can differ by several points. The share of children ever admitted is `r N$inp_weighted$text` weighted, compared with `r N$inp_sample$text` of the sample.
+
+**The membership segment is the only proxy of socioeconomic position, and the claims carry no household wealth.** Concentration indices rank five segments, not individuals. The paper counts monitored condition groups rather than using a classification of complex chronic conditions in childhood [@feudtner2014]. The data cannot separate disease, access, diagnosis, coding and claim completeness. Statements about groups served less therefore describe differences in recorded contact. The spending figures project nominal amounts using claim weights.
+
+## Implications for JKN and programme monitoring {#sec-discussion-impl}
+
+**Five indicators from the claims would show whether child health care under JKN improves.** The share of children entering at primary care, by membership segment and island, would show whether gatekeeping works for children outside the infant group. The share of outpatient hospital visits with a recorded primary-care referral would show whether the referral field is used. A recorded referral for admissions is still missing. The share of admissions for ACSC and weighted vaccine-preventable admissions would show whether primary care and immunisation prevent admissions. The served rate per 1,000 child members, by province and segment, would show whether gaps between regions and segments narrow. With child membership by province, segment and age for each year, the rates would be annual and comparable.
+
+**The claims point to the east of the country and the subsidised segments as the first places to look.** The four provinces of Maluku and Papua serve the fewest children per 1,000 child members and send the largest share of hospital episodes across provincial borders. The regionally subsidised segment has the lowest served rate and the second highest share of entry through an inpatient stay. The pattern is compatible with children first reaching care at the hospital. The paper interprets the pattern as an association between recorded contact and membership. The claims cannot show a cause.
